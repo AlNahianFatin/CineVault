@@ -14,7 +14,7 @@
 
 **A modern, feature-rich web application for exploring TV shows, powered by React and Vite.**
 
-[Live Demo](https://cine-vault-sage-xi.vercel.app) 
+[Live Link](https://cine-vault-sage-xi.vercel.app) 
 
 </div>
 
